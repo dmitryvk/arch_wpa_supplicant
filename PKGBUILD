@@ -3,7 +3,7 @@
 
 pkgname=wpa_supplicant
 pkgver=2.6
-pkgrel=3
+pkgrel=4
 epoch=1
 pkgdesc="A utility providing key negotiation for WPA wireless networks"
 url="http://hostap.epitest.fi/wpa_supplicant"
