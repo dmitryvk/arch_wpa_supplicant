@@ -46,6 +46,19 @@ source=(
 
   # https://bugs.archlinux.org/task/78770
   0010-Don-t-upgrade-SSL-security-level-to-1-when-setting-c.patch
+
+  # More unit improvements from Debian
+  0011-Add-reload-support-to-the-systemd-unit-files.patch
+
+  # https://salsa.debian.org/debian/wpa/-/commit/5e9486d9de777c9145bcc8bf8048a08abf539cac
+  0012-wnm-Choose-best-available-bss-not-just-first-one.patch
+  0013-wpa_supplicant-Fix-wpa_supplicant-configuration-pars.patch
+
+  # https://salsa.debian.org/debian/wpa/-/commit/f0d078409df01fa466523c2ab015274c351a83c0
+  0014-Abort-ongoing-scan.patch
+
+  # https://salsa.debian.org/debian/wpa/-/commit/fdcff9f7b4c699f94e38e519e34220e528bee2f9
+  0015-Override-ieee80211w-from-pmf-for-AP-mode-in-wpa_supp.patch
 )
 validpgpkeys=('EC4AA0A991A5F2464582D52D2B6EF432EFC895FA') # Jouni Malinen
 sha256sums=('20df7ae5154b3830355f8ab4269123a87affdea59fe74fe9292a91d0d7e17b2f'
@@ -60,7 +73,12 @@ sha256sums=('20df7ae5154b3830355f8ab4269123a87affdea59fe74fe9292a91d0d7e17b2f'
             'b15f14529bdcc1f81c60dec5f6ecab7a99d707e4f2803cc3b2bdb12b6cb5d609'
             '19083e95a4e2d55d49c1a17ba69b0f4a672f7ec9a0a0a068c2aa59b57d781895'
             '3091f0628935452938a4a5be4eef47a2dfe69d7e81afdd4275f0a01ec7e6b9c5'
-            'ce900a58e015fc7bbcbf13a9f5c56122d69882f66c38d35c1e44bc25c133285a')
+            'ce900a58e015fc7bbcbf13a9f5c56122d69882f66c38d35c1e44bc25c133285a'
+            '0a76943fdc64e80015bc21c873a350ac82d23e662541712a4f92f51f6fe10c72'
+            '6bfd4cc1521d6a696fa0645eaf60ef220f693564ae2e0ed2bafc76dd0ce62ca3'
+            '70cc90bdb9349b7dea06ebbd776c94c76b497d8ca26d328d8ab12d504c578787'
+            '3a98842a405df9b3e5a10734ab106744c392fd677ac652f994610420ccf039a0'
+            '39ee3f6dbf665f167cec8d33f0ba9f97a64aaa22f87f9cc5ac3e41f7b42ca559')
 
 prepare() {
   cd $pkgname-$pkgver
