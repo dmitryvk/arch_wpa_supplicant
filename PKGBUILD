@@ -40,6 +40,12 @@ source=(
 
   # https://lists.infradead.org/pipermail/hostap/2022-April/040352.html
   0008-AP-guard-FT-SAE-code-with-CONFIG_IEEE80211R_AP.patch
+
+  # https://w1.fi/cgit/hostap/commit/?id=e9b4ad2364c68130c7618a88a171e29e0e15007e
+  0009-OpenSSL-Apply-connection-flags-before-reading-certif.patch
+
+  # https://bugs.archlinux.org/task/78770
+  0010-Don-t-upgrade-SSL-security-level-to-1-when-setting-c.patch
 )
 validpgpkeys=('EC4AA0A991A5F2464582D52D2B6EF432EFC895FA') # Jouni Malinen
 sha256sums=('20df7ae5154b3830355f8ab4269123a87affdea59fe74fe9292a91d0d7e17b2f'
@@ -52,7 +58,9 @@ sha256sums=('20df7ae5154b3830355f8ab4269123a87affdea59fe74fe9292a91d0d7e17b2f'
             'cf25c805c9f65f529d7bbfbeabba4317fe7ae1529aca146fc3e8f0c777118d0e'
             'fa285fdbde33a345d1d5c91344c7a393d40e8cb4d16ac9c9297982fe16bfad77'
             'b15f14529bdcc1f81c60dec5f6ecab7a99d707e4f2803cc3b2bdb12b6cb5d609'
-            '19083e95a4e2d55d49c1a17ba69b0f4a672f7ec9a0a0a068c2aa59b57d781895')
+            '19083e95a4e2d55d49c1a17ba69b0f4a672f7ec9a0a0a068c2aa59b57d781895'
+            '3091f0628935452938a4a5be4eef47a2dfe69d7e81afdd4275f0a01ec7e6b9c5'
+            'ce900a58e015fc7bbcbf13a9f5c56122d69882f66c38d35c1e44bc25c133285a')
 
 prepare() {
   cd $pkgname-$pkgver
