@@ -10,7 +10,7 @@ epoch=2
 pkgdesc='A utility providing key negotiation for WPA wireless networks'
 url='https://w1.fi/wpa_supplicant/'
 arch=(x86_64)
-license=(GPL)
+license=(BSD-3-Clause)
 depends=(openssl libdbus readline libnl pcsclite)
 install=wpa_supplicant.install
 source=(
@@ -121,4 +121,6 @@ package() {
   rm "$pkgdir"/usr/share/man/man8/wpa_{priv,gui}.8
 
   install -Dm644 systemd/*.service -t "$pkgdir/usr/lib/systemd/system"
+
+  install -Dm644 README "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }
