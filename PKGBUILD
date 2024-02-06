@@ -10,7 +10,7 @@ epoch=2
 pkgdesc='A utility providing key negotiation for WPA wireless networks'
 url='https://w1.fi/wpa_supplicant/'
 arch=(x86_64)
-license=(GPL)
+license=(BSD-3-Clause)
 depends=(openssl libdbus readline libnl pcsclite)
 install=wpa_supplicant.install
 source=(
@@ -101,7 +101,11 @@ build() {
 }
 
 package() {
-  cd $pkgname-$pkgver/$pkgname
+  cd $pkgname-$pkgver
+
+  install -Dm644 README "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+
+  cd $pkgname
 
   make LIBDIR=/usr/lib BINDIR=/usr/bin DESTDIR="$pkgdir" install
 
