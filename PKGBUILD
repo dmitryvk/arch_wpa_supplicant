@@ -101,11 +101,7 @@ build() {
 }
 
 package() {
-  cd $pkgname-$pkgver
-
-  install -Dm644 README "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
-
-  cd $pkgname
+  cd $pkgname-$pkgver/$pkgname
 
   make LIBDIR=/usr/lib BINDIR=/usr/bin DESTDIR="$pkgdir" install
 
@@ -125,4 +121,6 @@ package() {
   rm "$pkgdir"/usr/share/man/man8/wpa_{priv,gui}.8
 
   install -Dm644 systemd/*.service -t "$pkgdir/usr/lib/systemd/system"
+
+  install -Dm644 ../README "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }
