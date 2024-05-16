@@ -11,6 +11,7 @@ pkgbase = wpa_supplicant
 	makedepends = docbook-utils
 	makedepends = git
 	makedepends = perl-sgmls
+	depends = glibc
 	depends = libdbus
 	depends = libnl
 	depends = openssl

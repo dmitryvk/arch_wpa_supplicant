@@ -12,6 +12,7 @@ url='https://w1.fi/wpa_supplicant/'
 arch=(x86_64)
 license=(BSD-3-Clause)
 depends=(
+  glibc
   libdbus
   libnl
   openssl
