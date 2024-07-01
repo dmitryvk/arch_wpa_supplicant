@@ -1,7 +1,8 @@
 [wpa_supplicant]
 source = "git"
 git = "https://w1.fi/hostap.git"
-from_pattern = "hostap_(\\d+)\\_(\\d+)"
-to_pattern = "\\1.\\2"
-ignored = "hostap-1-bp"
+include_regex = 'hostap(_\d+)+'
+prefix = "hostap_"
+from_pattern = "_"
+to_pattern = "."
 use_max_tag = true
