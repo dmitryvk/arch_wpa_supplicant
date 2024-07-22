@@ -19,7 +19,7 @@ Bug-Debian: https://bugs.debian.org/931554
  4 files changed, 4 insertions(+)
 
 diff --git a/wpa_supplicant/systemd/wpa_supplicant-nl80211.service.arg.in b/wpa_supplicant/systemd/wpa_supplicant-nl80211.service.arg.in
-index da69a8705ce8..aa1279591735 100644
+index 4eab33526bba..577e550477f0 100644
 --- a/wpa_supplicant/systemd/wpa_supplicant-nl80211.service.arg.in
 +++ b/wpa_supplicant/systemd/wpa_supplicant-nl80211.service.arg.in
 @@ -10,6 +10,7 @@ Wants=network.target
@@ -43,7 +43,7 @@ index ca3054bc6d55..c0855babd4d1 100644
  [Install]
  WantedBy=multi-user.target
 diff --git a/wpa_supplicant/systemd/wpa_supplicant.service.arg.in b/wpa_supplicant/systemd/wpa_supplicant.service.arg.in
-index 55d2b9c81712..2097be324869 100644
+index b0d610fa8efb..57f6f51ce4cf 100644
 --- a/wpa_supplicant/systemd/wpa_supplicant.service.arg.in
 +++ b/wpa_supplicant/systemd/wpa_supplicant.service.arg.in
 @@ -10,6 +10,7 @@ Wants=network.target
