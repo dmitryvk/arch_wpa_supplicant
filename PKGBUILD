@@ -1,11 +1,11 @@
-# Maintainer:
+# Maintainer: Morten Linderud <foxboron@archlinux.org>
 # Contributor: Bartłomiej Piotrowski <bpiotrowski@archlinux.org>
 # Contributor: Thomas Bächler <thomas@archlinux.org>
 # Contributor: loqs
 
 pkgname=wpa_supplicant
 pkgver=2.11
-pkgrel=2
+pkgrel=3
 epoch=2
 pkgdesc='A utility providing key negotiation for WPA wireless networks'
 url='https://w1.fi/wpa_supplicant/'
