@@ -73,6 +73,9 @@ prepare() {
     patch -Np1 < "../$src"
   done
 
+  # Cherry-pick a nullptr crash fix.
+  git cherry-pick -n 015f6a5a0cd1c8b0d40441b9fd9e4c8658bc9493
+
   cp ../wpa_supplicant_config $pkgname/.config
 }
 
