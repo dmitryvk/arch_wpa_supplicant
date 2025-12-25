@@ -5,7 +5,7 @@
 
 pkgname=wpa_supplicant
 pkgver=2.11
-pkgrel=4
+pkgrel=5
 epoch=2
 pkgdesc='A utility providing key negotiation for WPA wireless networks'
 url='https://w1.fi/wpa_supplicant/'
@@ -51,7 +51,7 @@ source=(
   0007-nl80211-add-extra-ies-only-if-allowed-by-driver.patch
 
   # https://w1.fi/cgit/hostap/commit/?id=c330b5820eefa8e703dbce7278c2a62d9c69166a
-  0008-Send-CTRL-EVENT-SIGNAL-CHange-message-to-control-interfaces-only.patch
+  0008-Send-CTRL-EVENT-SIGNAL-CHANGE-message-to-control-interfaces-only.patch
 )
 b2sums=('163d2e6644902f36b3b5f25e328221fa34495d745801e8d3dce874b05366c81370ef75c8f7e0198e206a3d04c5ea4bb501bf97693fa481e15cf5067d80ab0c1e'
         '9785af24e59e3d48dc3ab055cc6b9e5bbf081e801fbbfa70d532c2ad8f7f4e59c2679385c75aa02f856ec387cd5182640ff91d892aed9846c738da57e05574d9'

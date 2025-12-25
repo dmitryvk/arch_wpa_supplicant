@@ -1,7 +1,7 @@
 pkgbase = wpa_supplicant
 	pkgdesc = A utility providing key negotiation for WPA wireless networks
 	pkgver = 2.11
-	pkgrel = 4
+	pkgrel = 5
 	epoch = 2
 	url = https://w1.fi/wpa_supplicant/
 	install = wpa_supplicant.install
@@ -26,7 +26,7 @@ pkgbase = wpa_supplicant
 	source = 0005-Add-IgnoreOnIsolate-yes-to-keep-wpa-supplicant-runni.patch
 	source = 0006-Add-reload-support-to-the-systemd-unit-files.patch
 	source = 0007-nl80211-add-extra-ies-only-if-allowed-by-driver.patch
-	source = 0008-Send-CTRL-EVENT-SIGNAL-CHange-message-to-control-interfaces-only.patch
+	source = 0008-Send-CTRL-EVENT-SIGNAL-CHANGE-message-to-control-interfaces-only.patch
 	validpgpkeys = EC4AA0A991A5F2464582D52D2B6EF432EFC895FA
 	b2sums = 163d2e6644902f36b3b5f25e328221fa34495d745801e8d3dce874b05366c81370ef75c8f7e0198e206a3d04c5ea4bb501bf97693fa481e15cf5067d80ab0c1e
 	b2sums = 9785af24e59e3d48dc3ab055cc6b9e5bbf081e801fbbfa70d532c2ad8f7f4e59c2679385c75aa02f856ec387cd5182640ff91d892aed9846c738da57e05574d9
