@@ -31,6 +31,7 @@ path = [
     "0005-Add-IgnoreOnIsolate-yes-to-keep-wpa-supplicant-runni.patch",
     "0006-Add-reload-support-to-the-systemd-unit-files.patch",
     "0007-nl80211-add-extra-ies-only-if-allowed-by-driver.patch",
+    "0008-Send-CTRL-EVENT-SIGNAL-CHANGE-message-to-control-interfaces-only.patch",
 ]
 SPDX-FileCopyrightText = "wpa_supplicant contributors"
 SPDX-License-Identifier = "BSD-3-Clause"
