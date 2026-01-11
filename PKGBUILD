@@ -3,9 +3,9 @@
 # Contributor: Thomas Bächler <thomas@archlinux.org>
 # Contributor: loqs
 
-pkgname=wpa_supplicant
+pkgname=wpa_supplicant_dvk
 pkgver=2.11
-pkgrel=5
+pkgrel=6
 epoch=2
 pkgdesc='A utility providing key negotiation for WPA wireless networks'
 url='https://w1.fi/wpa_supplicant/'
@@ -54,7 +54,7 @@ source=(
   0008-Send-CTRL-EVENT-SIGNAL-CHANGE-message-to-control-interfaces-only.patch
 )
 b2sums=('163d2e6644902f36b3b5f25e328221fa34495d745801e8d3dce874b05366c81370ef75c8f7e0198e206a3d04c5ea4bb501bf97693fa481e15cf5067d80ab0c1e'
-        '9785af24e59e3d48dc3ab055cc6b9e5bbf081e801fbbfa70d532c2ad8f7f4e59c2679385c75aa02f856ec387cd5182640ff91d892aed9846c738da57e05574d9'
+        'e8a736a5bd49007c49df261871f0996faec3b26c15063f949bf153a35d6e62d2a681805564424861609e1610571d1278c460892f178bdab3c5451b268664f8ed'
         '96b82aaa5315e931424150d47e52f70186e2eea3928a5c97792473b69e8f92463863e8044e073bf940d597a3620f63381bd6996a594c85977785cdce4038f768'
         'bd00e0f6c04db9c2dc274763b97dace4d886fb105b0a605bb15877ee84e4a93a7b95ab9a0242b4937c748c8e7991e3dddb795ac4c2b0e99be0f5e48098041b70'
         'aaa7604faf1fede451582c8b981579cc86724a66c783d8368d1c122e0c381b75842d83bd85a982c1d4461d65bc74e62d34768762d15b4005a24a17e1392a109a'
@@ -66,6 +66,9 @@ b2sums=('163d2e6644902f36b3b5f25e328221fa34495d745801e8d3dce874b05366c81370ef75c
 validpgpkeys=(
   EC4AA0A991A5F2464582D52D2B6EF432EFC895FA # Jouni Malinen <j@w1.fi>
 )
+conflicts=(wpa_supplicant)
+provides=(wpa_supplicant)
+replaces=(wpa_supplicant)
 
 prepare() {
   cd hostap
@@ -80,7 +83,7 @@ prepare() {
   # Cherry-pick a nullptr crash fix.
   git cherry-pick -n 015f6a5a0cd1c8b0d40441b9fd9e4c8658bc9493
 
-  cp ../wpa_supplicant_config $pkgname/.config
+  cp ../wpa_supplicant_config wpa_supplicant/.config
 }
 
 _make() {
@@ -94,7 +97,7 @@ _make() {
 }
 
 build() {
-  cd hostap/$pkgname
+  cd hostap/wpa_supplicant
 
   _make
   _make eapol_test
@@ -102,7 +105,7 @@ build() {
 }
 
 package() {
-  cd hostap/$pkgname
+  cd hostap/wpa_supplicant
 
   _make DESTDIR="$pkgdir" install
 
